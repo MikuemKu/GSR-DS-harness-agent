@@ -1,0 +1,33 @@
+{
+  "contractVersion": 1,
+  "runtimeEnforcement": "declarative-and-tested; runtime MCP isolation is unverified",
+  "figmaReadTools": [
+    "mcp__codex_apps__figma_get_metadata",
+    "mcp__codex_apps__figma_get_design_context",
+    "mcp__codex_apps__figma_get_screenshot",
+    "mcp__codex_apps__figma_get_variable_defs",
+    "mcp__codex_apps__figma_get_libraries",
+    "mcp__codex_apps__figma_search_design_system",
+    "mcp__codex_apps__figma_list_file_components_for_code_connect",
+    "mcp__codex_apps__figma_get_context_for_code_connect"
+  ],
+  "figmaWriteTools": [
+    "mcp__codex_apps__figma_use_figma",
+    "mcp__codex_apps__figma_create_new_file",
+    "mcp__codex_apps__figma_upload_assets",
+    "mcp__codex_apps__figma_add_code_connect_map",
+    "mcp__codex_apps__figma_send_code_connect_mappings"
+  ],
+  "figmaPublishTools": [],
+  "publishCapability": "unverified-manual-only",
+  "pluginReadOnlyAuditCapability": "enabled-with-static-allowlist; runtime enforcement is unverified",
+  "roles": {
+    "design-system-orchestrator": { "allow": ["local-read", "local-write-output", "local-validation", "agent-delegation"], "figma": [] },
+    "design-system-policy-reviewer": { "allow": ["local-read"], "figma": [] },
+    "figma-system-auditor": { "allow": ["local-read", "local-write-output", "plugin-readonly-audit"], "figma": ["$figmaReadTools", "mcp__codex_apps__figma_use_figma"] },
+    "migration-planner": { "allow": ["local-read", "local-write-output"], "figma": [] },
+    "figma-content-editor": { "allow": ["local-read", "local-write-output"], "figma": ["mcp__codex_apps__figma_get_metadata", "mcp__codex_apps__figma_get_design_context", "mcp__codex_apps__figma_get_screenshot", "mcp__codex_apps__figma_use_figma"] },
+    "figma-system-editor": { "allow": ["local-read", "local-write-output"], "figma": ["mcp__codex_apps__figma_use_figma"] },
+    "figma-system-validator": { "allow": ["local-read", "local-write-output"], "figma": ["$figmaReadTools"] }
+  }
+}

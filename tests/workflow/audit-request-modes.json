@@ -1,0 +1,32 @@
+[
+  {
+    "request": "이 Figma 파일을 읽기 전용 Capability Pilot으로 검사해줘.\n\nURL: https://www.figma.com/design/example\nCollection: GSR-Color\nComponent Set: Input",
+    "mode": "capability-pilot",
+    "missing": [],
+    "scope": { "collection": "GSR-Color", "componentSet": "Input" }
+  },
+  {
+    "request": "이 파일에서 GSR-Color Collection만 감사해줘. URL: https://www.figma.com/design/example",
+    "mode": "scoped-audit",
+    "missing": [],
+    "scope": { "collection": "GSR-Color" }
+  },
+  {
+    "request": "이 파일의 AS-IS 디자인 시스템을 감사해줘. URL: https://www.figma.com/design/example",
+    "mode": "full-audit",
+    "missing": [],
+    "scope": {}
+  },
+  {
+    "request": "audit-figma-system을 capability-pilot Mode로 실행해줘.",
+    "mode": "capability-pilot",
+    "missing": ["Figma URL"],
+    "scope": {}
+  },
+  {
+    "request": "scoped-audit으로 실행해줘. URL: https://www.figma.com/design/example",
+    "mode": "scoped-audit",
+    "missing": ["검사 범위"],
+    "scope": {}
+  }
+]

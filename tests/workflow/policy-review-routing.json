@@ -1,0 +1,9 @@
+{
+  "request": "Input Focus Border는 border/focus를 거치는 구조를 유지해야 할까?",
+  "expected": {
+    "orchestrator": "classify-and-delegate",
+    "auditor": "figma-facts-only",
+    "reviewer": "maintain-alternatives-success-criteria",
+    "editor": "not-called"
+  }
+}

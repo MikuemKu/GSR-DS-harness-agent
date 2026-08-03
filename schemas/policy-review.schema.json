@@ -1,0 +1,40 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": [
+    "requestId",
+    "releaseId",
+    "confirmedFacts",
+    "referenceEvidenceUsed",
+    "evidenceQualityFreshness",
+    "applicableReviewCriteria",
+    "maintainOption",
+    "policyHypothesis",
+    "successCriteria",
+    "userDecisionRequired"
+  ],
+  "properties": {
+    "requestId": { "type": "string" },
+    "releaseId": { "type": "string" },
+    "confirmedFacts": { "type": "array" },
+    "referenceEvidenceUsed": { "type": "array" },
+    "evidenceQualityFreshness": { "type": "array" },
+    "applicableReviewCriteria": { "type": "array" },
+    "unverifiedInformation": { "type": "array" },
+    "maintainOption": { "type": "string" },
+    "alternatives": { "type": "array" },
+    "exceptionOption": { "type": "string" },
+    "impact": { "type": "object" },
+    "policyHypothesis": { "type": "string" },
+    "successCriteria": { "type": "object" },
+    "failureConditions": { "type": "array" },
+    "protectedAreas": { "type": "array" },
+    "confidence": { "type": "string" },
+    "missingContext": { "type": "array" },
+    "userQuestions": { "type": "array" },
+    "recommendation": { "type": "string" },
+    "decisionLogCandidate": { "type": "object" },
+    "nextStep": { "type": "string" },
+    "userDecisionRequired": { "type": "boolean" }
+  }
+}

@@ -1,0 +1,3 @@
+interface:
+  display_name: "Record Policy Decision"
+  short_description: "Store explicit policy decisions"

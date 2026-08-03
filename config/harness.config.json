@@ -1,0 +1,11 @@
+{
+  "projectName": "Design System Harness",
+  "packageName": "design-system-harness",
+  "phase": "release-workflow-designed",
+  "sourceOfTruth": {
+    "asIs": "Figma inspection evidence",
+    "toBe": ["docs/design-system-principles.md", "docs/policy-review-criteria.md", "docs/reference-evidence-policy.md", "docs/decision-log.md", "docs/exception-log.md"],
+    "apply": ["docs/migration-map.md", "templates/publish-plan.md"]
+  },
+  "outputRoot": "outputs"
+}

@@ -1,0 +1,3 @@
+interface:
+  display_name: "Figma Variable Audit"
+  short_description: "Audit Variable evidence read-only"

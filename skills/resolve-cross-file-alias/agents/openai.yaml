@@ -1,0 +1,3 @@
+interface:
+  display_name: "Resolve Cross-file Alias"
+  short_description: "Classify cross-file alias evidence"

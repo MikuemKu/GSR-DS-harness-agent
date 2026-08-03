@@ -1,0 +1,3 @@
+interface:
+  display_name: "Validate Figma System"
+  short_description: "Independently validate Figma evidence"

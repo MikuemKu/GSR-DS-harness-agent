@@ -1,0 +1,28 @@
+{
+  "name": "design-system-harness",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Read-first control harness for Figma design systems.",
+  "type": "module",
+  "scripts": {
+    "validate:agents": "node scripts/validate-agent-config.mjs",
+    "validate:skills": "node scripts/validate-skills.mjs",
+    "validate:schemas": "node scripts/validate-output-schema.mjs",
+    "validate:policy-decisions": "node scripts/validate-policy-decisions.mjs",
+    "validate:aliases": "node scripts/validate-alias-graph.mjs",
+    "validate:permissions": "node scripts/validate-permissions.mjs",
+    "test:workflow": "node scripts/test-read-only-workflow.mjs",
+    "test:audit-modes": "node scripts/test-audit-request-modes.mjs",
+    "test:policy-routing": "node scripts/test-policy-review-routing.mjs",
+    "test:release-gates": "node scripts/test-release-approval-gates.mjs",
+    "test:semantic-workflow": "node scripts/test-semantic-integration-workflow.mjs",
+    "test:named-targets": "node scripts/test-named-target-routing.mjs",
+    "test:content-authoring": "node scripts/test-content-authoring-workflow.mjs",
+    "test:plugin-readonly-audit": "node scripts/test-plugin-readonly-audit.mjs",
+    "test:skill-scenarios": "node scripts/test-skill-workflow-scenarios.mjs",
+    "test:code-workflow": "node scripts/test-code-workflow-routing.mjs",
+    "test:official-policy": "node scripts/test-official-policy-import.mjs",
+    "test": "npm run validate:agents && npm run validate:skills && npm run validate:schemas && npm run validate:policy-decisions && npm run validate:aliases && npm run validate:permissions && npm run test:workflow && npm run test:audit-modes && npm run test:policy-routing && npm run test:release-gates && npm run test:semantic-workflow && npm run test:named-targets && npm run test:content-authoring && npm run test:plugin-readonly-audit && npm run test:skill-scenarios && npm run test:code-workflow && npm run test:official-policy"
+  },
+  "engines": { "node": ">=20" }
+}

@@ -1,0 +1,1 @@
+{"$schema":"https://json-schema.org/draft/2020-12/schema","type":"object","required":["releaseId","approvedDecisionId","batches","protectedScope"],"properties":{"releaseId":{"type":"string"},"approvedDecisionId":{"type":"string"},"batches":{"type":"array"},"protectedScope":{"type":"array"}}}

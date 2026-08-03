@@ -1,0 +1,43 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": ["decisions"],
+  "properties": {
+    "decisions": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "decisionId",
+          "title",
+          "topic",
+          "status",
+          "keywords",
+          "affectedVariables",
+          "affectedComponents",
+          "affectedCollections",
+          "affectedProducts",
+          "reconsiderWhen",
+          "supersedes",
+          "supersededBy",
+          "recordPath"
+        ],
+        "properties": {
+          "decisionId": { "type": "string", "pattern": "^DS-DEC-[0-9]{3}$" },
+          "title": { "type": "string" },
+          "topic": { "type": "string" },
+          "status": { "enum": ["APPROVED", "DEFERRED", "REJECTED", "EXCEPTION_APPROVED", "SUPERSEDED"] },
+          "keywords": { "type": "array" },
+          "affectedVariables": { "type": "array" },
+          "affectedComponents": { "type": "array" },
+          "affectedCollections": { "type": "array" },
+          "affectedProducts": { "type": "array" },
+          "reconsiderWhen": { "type": "array" },
+          "supersedes": { "type": ["string", "null"] },
+          "supersededBy": { "type": ["string", "null"] },
+          "recordPath": { "type": "string" }
+        }
+      }
+    }
+  }
+}

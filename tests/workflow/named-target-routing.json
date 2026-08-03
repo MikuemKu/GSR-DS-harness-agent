@@ -1,0 +1,6 @@
+{
+  "readRequest": "글로벌 디자인 시스템의 현재 정책을 검토해줘.",
+  "expectedTarget": "global-design-system",
+  "editRequest": "Global Design System의 Input을 수정해줘.",
+  "expectedMissing": ["current exact Figma /design/ URL", "node-id", "Figma-change approval"]
+}

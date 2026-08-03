@@ -1,0 +1,24 @@
+{
+  "contractVersion": 1,
+  "designatedRole": "figma-system-auditor",
+  "tool": "mcp__codex_apps__figma_use_figma",
+  "purpose": "Variable full-audit and capability-pilot only",
+  "allowedFigmaApiCalls": [
+    "figma.variables.getLocalVariableCollectionsAsync",
+    "figma.variables.getLocalVariablesAsync",
+    "figma.variables.getVariableByIdAsync",
+    "figma.teamLibrary.getAvailableLibraryVariableCollectionsAsync",
+    "figma.teamLibrary.getVariablesInLibraryCollectionAsync"
+  ],
+  "forbiddenApiPatterns": [
+    "create", "set", "rename", "remove", "delete", "bind", "detach", "appendChild", "insertChild", "publish", "saveVersionHistory", "triggerUndo", "setSharedPluginData", "clientStorage"
+  ],
+  "requiredConditions": [
+    "explicit-variable-audit-request",
+    "exact-figma-file-target",
+    "static-allowlist-check-before-call",
+    "return-only-inventory-data",
+    "no-local-harness-edit-during-audit"
+  ],
+  "runtimeEnforcement": "static contract only; actual Plugin API runtime isolation is unverified"
+}

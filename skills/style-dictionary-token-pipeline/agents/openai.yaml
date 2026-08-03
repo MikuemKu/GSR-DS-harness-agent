@@ -1,0 +1,3 @@
+interface:
+  display_name: "Style Dictionary Pipeline"
+  short_description: "Guide token generation"

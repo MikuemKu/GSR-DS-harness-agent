@@ -1,0 +1,15 @@
+{
+  "query": "Pressed를 on-light와 on-dark로 분리하고 싶다.",
+  "expectedRelevantDecisionIds": ["DS-DEC-001", "DS-DEC-002", "DS-DEC-006"],
+  "expectedIrrelevantDecisionIds": ["DS-DEC-003", "DS-DEC-004"],
+  "sameConditionValidity": "STILL_VALID",
+  "changedConditionValidity": "CONDITIONS_CHANGED",
+  "ambiguousDecisionText": "A안이 더 나은 것 같아.",
+  "explicitDecisionTexts": {
+    "APPROVED": "A안으로 결정할게",
+    "DEFERRED": "이번에는 보류해줘",
+    "REJECTED": "이 제안은 반영하지 않기로 했어",
+    "EXCEPTION_APPROVED": "이 경우만 예외로 허용해줘",
+    "SUPERSEDED": "기존 결정을 이 내용으로 대체해줘"
+  }
+}

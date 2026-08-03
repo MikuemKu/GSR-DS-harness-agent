@@ -1,0 +1,5 @@
+{
+  "aliasPath": ["blue/500", "brand/default", "border/focus", "input/focus/border"],
+  "failureOutcome": ["RELEASE_FAILED", "REVISION_REQUIRED"],
+  "mustNotAdvanceTo": "APPROVED_FOR_ORG_UPDATE"
+}

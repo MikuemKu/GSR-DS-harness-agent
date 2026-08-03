@@ -1,0 +1,1 @@
+{"$schema":"https://json-schema.org/draft/2020-12/schema","type":"object","required":["releaseId","policyStatus","changeStatus","publishStatus","unverifiedItems"],"properties":{"releaseId":{"type":"string"},"policyStatus":{"type":"string"},"changeStatus":{"type":"string"},"publishStatus":{"type":"string"},"unverifiedItems":{"type":"array","items":{"type":"string"}}}}

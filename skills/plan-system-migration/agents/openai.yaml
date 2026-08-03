@@ -1,0 +1,3 @@
+interface:
+  display_name: "Plan System Migration"
+  short_description: "Plan only approved system changes"

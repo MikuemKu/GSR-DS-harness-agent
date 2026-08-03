@@ -1,0 +1,56 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": ["nodes", "edges"],
+  "properties": {
+    "nodes": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "path", "resolvedValue"],
+        "properties": {
+          "id": { "type": "string" },
+          "path": { "type": "string" },
+          "type": { "type": "string" },
+          "resolvedValue": {},
+          "modeValues": { "type": "object" }
+        }
+      }
+    },
+    "edges": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["from", "to", "relationshipStatus"],
+        "properties": {
+          "from": { "type": "string" },
+          "to": { "type": "string" },
+          "relationshipStatus": {
+            "type": "string",
+            "enum": [
+              "CONFIRMED_CROSS_FILE_ALIAS",
+              "ASSUMED_BY_NAMING_CONVENTION",
+              "NAME_MATCH_ONLY",
+              "VALUE_MATCH_ONLY",
+              "AMBIGUOUS_NAME_MATCH",
+              "CONFLICT",
+              "UNAVAILABLE_WITH_CURRENT_TOOL"
+            ]
+          },
+          "evidence": {
+            "type": "object",
+            "properties": {
+              "aliasTargetIdOrKeyConfirmed": { "type": "boolean" },
+              "aliasTargetFullPathMatches": { "type": "boolean" },
+              "uniqueGlobalNameInScope": { "type": "boolean" },
+              "typeMatches": { "type": "boolean" },
+              "modeResolvedValuesMatch": { "type": "boolean" },
+              "sourceExposesAliasTargetName": { "type": "boolean" },
+              "toolExposesRequiredAliasFields": { "type": "boolean" }
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,3 @@
+interface:
+  display_name: "Check Code Token Compliance"
+  short_description: "Audit local code token usage"

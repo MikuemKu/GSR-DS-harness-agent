@@ -1,0 +1,113 @@
+{
+  "nodes": [
+    { "id": "var-blue-500", "path": "blue/500", "type": "COLOR", "resolvedValue": "#2F6BFF", "modeValues": { "light": "#2F6BFF" } },
+    { "id": "var-brand-default", "path": "brand/default", "type": "COLOR", "resolvedValue": "#2F6BFF", "modeValues": { "light": "#2F6BFF" } },
+    { "id": "var-border-focus", "path": "border/focus", "type": "COLOR", "resolvedValue": "#2F6BFF", "modeValues": { "light": "#2F6BFF" } },
+    { "id": "var-input-focus-border", "path": "input/focus/border", "type": "COLOR", "resolvedValue": "#2F6BFF", "modeValues": { "light": "#2F6BFF" } },
+    { "id": "var-checkbox-checked-bg", "path": "checkbox/checked/bg", "type": "COLOR", "resolvedValue": "#2F6BFF", "modeValues": { "light": "#2F6BFF" } },
+    { "id": "var-name-only", "path": "status/info/text", "type": "COLOR", "resolvedValue": "#1A1A1A", "modeValues": { "light": "#1A1A1A" } },
+    { "id": "var-ambiguous-a", "path": "gray/900", "type": "COLOR", "resolvedValue": "#111111", "modeValues": { "light": "#111111" } },
+    { "id": "var-ambiguous-b", "path": "gray/900", "type": "COLOR", "resolvedValue": "#111111", "modeValues": { "light": "#111111" } },
+    { "id": "var-conflict", "path": "brand/default-conflict", "type": "COLOR", "resolvedValue": "#FF0000", "modeValues": { "light": "#FF0000" } },
+    { "id": "var-unavailable", "path": "unknown/alias", "type": "COLOR", "resolvedValue": "#000000", "modeValues": { "light": "#000000" } }
+  ],
+  "edges": [
+    {
+      "from": "var-border-focus",
+      "to": "var-brand-default",
+      "relationshipStatus": "CONFIRMED_CROSS_FILE_ALIAS",
+      "evidence": {
+        "aliasTargetIdOrKeyConfirmed": true,
+        "toolExposesRequiredAliasFields": true
+      }
+    },
+    {
+      "from": "var-brand-default",
+      "to": "var-blue-500",
+      "relationshipStatus": "ASSUMED_BY_NAMING_CONVENTION",
+      "evidence": {
+        "aliasTargetIdOrKeyConfirmed": false,
+        "aliasTargetFullPathMatches": true,
+        "uniqueGlobalNameInScope": true,
+        "typeMatches": true,
+        "modeResolvedValuesMatch": true,
+        "sourceExposesAliasTargetName": true,
+        "toolExposesRequiredAliasFields": false
+      }
+    },
+    {
+      "from": "var-name-only",
+      "to": "var-blue-500",
+      "relationshipStatus": "NAME_MATCH_ONLY",
+      "evidence": {
+        "aliasTargetIdOrKeyConfirmed": false,
+        "aliasTargetFullPathMatches": true,
+        "uniqueGlobalNameInScope": true,
+        "typeMatches": false,
+        "modeResolvedValuesMatch": false,
+        "sourceExposesAliasTargetName": true,
+        "toolExposesRequiredAliasFields": false
+      }
+    },
+    {
+      "from": "var-checkbox-checked-bg",
+      "to": "var-brand-default",
+      "relationshipStatus": "VALUE_MATCH_ONLY",
+      "evidence": {
+        "aliasTargetIdOrKeyConfirmed": false,
+        "aliasTargetFullPathMatches": false,
+        "uniqueGlobalNameInScope": true,
+        "typeMatches": true,
+        "modeResolvedValuesMatch": true,
+        "sourceExposesAliasTargetName": false,
+        "toolExposesRequiredAliasFields": false
+      }
+    },
+    {
+      "from": "var-input-focus-border",
+      "to": "var-ambiguous-a",
+      "relationshipStatus": "AMBIGUOUS_NAME_MATCH",
+      "evidence": {
+        "aliasTargetIdOrKeyConfirmed": false,
+        "aliasTargetFullPathMatches": true,
+        "uniqueGlobalNameInScope": false,
+        "typeMatches": true,
+        "modeResolvedValuesMatch": true,
+        "sourceExposesAliasTargetName": true,
+        "toolExposesRequiredAliasFields": false
+      }
+    },
+    {
+      "from": "var-input-focus-border",
+      "to": "var-conflict",
+      "relationshipStatus": "CONFLICT",
+      "evidence": {
+        "aliasTargetIdOrKeyConfirmed": false,
+        "aliasTargetFullPathMatches": true,
+        "uniqueGlobalNameInScope": true,
+        "typeMatches": true,
+        "modeResolvedValuesMatch": false,
+        "sourceExposesAliasTargetName": true,
+        "toolExposesRequiredAliasFields": false
+      }
+    },
+    {
+      "from": "var-unavailable",
+      "to": "var-blue-500",
+      "relationshipStatus": "UNAVAILABLE_WITH_CURRENT_TOOL",
+      "evidence": {
+        "aliasTargetIdOrKeyConfirmed": false,
+        "toolExposesRequiredAliasFields": false
+      }
+    },
+    {
+      "from": "var-input-focus-border",
+      "to": "var-border-focus",
+      "relationshipStatus": "CONFIRMED_CROSS_FILE_ALIAS",
+      "evidence": {
+        "aliasTargetIdOrKeyConfirmed": true,
+        "toolExposesRequiredAliasFields": true
+      }
+    }
+  ]
+}

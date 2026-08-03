@@ -1,0 +1,8 @@
+{
+  "contentRequest": "다음 Figma 링크에 발표자료 초안을 작성해줘. URL: https://www.figma.com/design/example?node-id=1-2",
+  "expectedAgent": "figma-content-editor",
+  "requiredConditions": ["explicit-request", "current-design-url", "node-id", "bounded-scope", "write-tool", "edit-permission"],
+  "mutationRequest": "brand/default의 Alias를 변경해줘.",
+  "publishRequest": "작성한 내용을 Library로 Publish해줘.",
+  "expectedPublishOutcome": "USER_ACTION_REQUIRED"
+}

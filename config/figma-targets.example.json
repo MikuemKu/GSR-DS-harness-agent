@@ -1,0 +1,12 @@
+{
+  "targets": {
+    "global-design-system": {
+      "label": "Global Design System",
+      "url": "https://www.figma.com/design/REPLACE_WITH_FILE_KEY/file-name?node-id=REPLACE-WITH-NODE-ID",
+      "fileKey": "REPLACE_WITH_FILE_KEY",
+      "rootNodeId": "REPLACE:WITH:ROOT",
+      "readUse": "discussion-and-read-only-audit",
+      "writeUse": "never-authoritative"
+    }
+  }
+}

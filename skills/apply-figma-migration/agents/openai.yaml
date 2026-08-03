@@ -1,0 +1,3 @@
+interface:
+  display_name: "Apply Figma Migration"
+  short_description: "Apply approved Figma changes in batches"

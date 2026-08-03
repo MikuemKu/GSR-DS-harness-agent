@@ -1,0 +1,79 @@
+{
+  "decisions": [
+    {
+      "decisionId": "DS-DEC-001",
+      "title": "Keep pressed state as one semantic role",
+      "topic": "interaction-state",
+      "status": "APPROVED",
+      "keywords": ["pressed", "on-light", "on-dark", "interaction"],
+      "affectedVariables": ["interaction/pressed"],
+      "affectedComponents": [],
+      "affectedCollections": ["Product Semantic"],
+      "affectedProducts": ["Edge"],
+      "reconsiderWhen": ["A product needs different pressed behavior for light and dark surfaces"],
+      "supersedes": null,
+      "supersededBy": "DS-DEC-006",
+      "recordPath": "fixtures/policy-decisions/decisions/DS-DEC-001-pressed-state-model.md"
+    },
+    {
+      "decisionId": "DS-DEC-002",
+      "title": "Defer pressed split",
+      "topic": "interaction-state",
+      "status": "DEFERRED",
+      "keywords": ["pressed", "defer"],
+      "affectedVariables": ["interaction/pressed"],
+      "affectedComponents": [],
+      "affectedCollections": ["Product Semantic"],
+      "affectedProducts": ["Edge"],
+      "reconsiderWhen": ["Two products repeat the same split request"],
+      "supersedes": null,
+      "supersededBy": null,
+      "recordPath": "fixtures/policy-decisions/decisions/DS-DEC-002-defer-pressed-split.md"
+    },
+    {
+      "decisionId": "DS-DEC-003",
+      "title": "Reject value-only role merge",
+      "topic": "semantic-role",
+      "status": "REJECTED",
+      "keywords": ["value-only", "merge", "role"],
+      "affectedVariables": ["input/focus/border", "border/focus"],
+      "affectedComponents": ["Input"],
+      "affectedCollections": ["Product Semantic"],
+      "affectedProducts": ["Edge"],
+      "reconsiderWhen": ["Role semantics are no longer distinct"],
+      "supersedes": null,
+      "supersededBy": null,
+      "recordPath": "fixtures/policy-decisions/decisions/DS-DEC-003-reject-value-only-merge.md"
+    },
+    {
+      "decisionId": "DS-DEC-004",
+      "title": "Allow product exception for dense table selected state",
+      "topic": "interaction-state",
+      "status": "EXCEPTION_APPROVED",
+      "keywords": ["selected", "dense-table", "exception"],
+      "affectedVariables": ["table/selected/background"],
+      "affectedComponents": ["DataTable"],
+      "affectedCollections": ["Product Semantic"],
+      "affectedProducts": ["Edge"],
+      "reconsiderWhen": ["Dense table selection policy is generalized"],
+      "supersedes": null,
+      "supersededBy": null,
+      "recordPath": "fixtures/policy-decisions/decisions/DS-DEC-004-dense-table-exception.md"
+    },
+    {
+      "decisionId": "DS-DEC-006",
+      "title": "Split pressed state by surface",
+      "topic": "interaction-state",
+      "status": "APPROVED",
+      "keywords": ["pressed", "on-light", "on-dark", "surface"],
+      "affectedVariables": ["interaction/pressed/on-light", "interaction/pressed/on-dark"],
+      "affectedComponents": [],
+      "affectedCollections": ["Product Semantic"],
+      "affectedProducts": ["Edge", "Storefront"],
+      "reconsiderWhen": ["Surface-specific pressed values converge again"],
+      "supersedes": "DS-DEC-001",
+      "supersededBy": null,
+      "recordPath": "fixtures/policy-decisions/decisions/DS-DEC-006-split-pressed-by-surface.md"
+    }
+  ]
+}

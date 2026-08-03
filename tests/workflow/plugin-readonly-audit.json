@@ -1,0 +1,11 @@
+{
+  "safeReadCode": "const collections = await figma.variables.getLocalVariableCollectionsAsync(); const variables = await figma.variables.getLocalVariablesAsync(); return { collections, variables };",
+  "unknownReadCode": "const node = await figma.getNodeByIdAsync('1:2'); return { node };",
+  "mutationCode": [
+    "figma.variables.createVariable('bad', collection, 'COLOR')",
+    "variable.setValueForMode(modeId, value)",
+    "node.appendChild(frame)",
+    "instance.detachInstance()",
+    "figma.saveVersionHistoryAsync('bad')"
+  ]
+}

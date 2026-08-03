@@ -1,0 +1,72 @@
+{
+  "decisions": [
+    {
+      "decisionId": "DS-DEC-001",
+      "title": "Import official Global and Product Semantic policy",
+      "topic": "design-system-governance",
+      "status": "APPROVED",
+      "keywords": [
+        "global-design-system",
+        "edge-semantic",
+        "semantic-starter-template",
+        "product-semantic",
+        "component-semantic",
+        "alias",
+        "naming",
+        "state-policy",
+        "semantic-wrapper",
+        "figma-inspection"
+      ],
+      "affectedVariables": [
+        "brand",
+        "text",
+        "icon",
+        "surface",
+        "background",
+        "border",
+        "interaction",
+        "input/focus/border",
+        "surface/selected",
+        "interaction/hover/on-light",
+        "interaction/hover/on-dark",
+        "text/disabled",
+        "icon/disabled",
+        "interaction/disabled",
+        "tag/palette-1/fg",
+        "tag/palette-1/bg"
+      ],
+      "affectedComponents": [
+        "button",
+        "tab",
+        "input",
+        "dropdown",
+        "checkbox",
+        "radiobutton",
+        "toggle",
+        "stepper",
+        "toast",
+        "tag",
+        "product-card"
+      ],
+      "affectedCollections": [
+        "Global Foundation",
+        "Product Semantic"
+      ],
+      "affectedProducts": [
+        "Edge",
+        "Semantic Starter Template copies"
+      ],
+      "reconsiderWhen": [
+        "A product needs independently different component semantics",
+        "Pressed gains confirmed on-light/on-dark policy differences",
+        "Textarea gains independent visual policy from Input",
+        "Tag palette meaning becomes fixed",
+        "Figma capability exposes stronger remote alias evidence",
+        "Global and Product Semantic ownership model changes"
+      ],
+      "supersedes": null,
+      "supersededBy": null,
+      "recordPath": "docs/decisions/DS-DEC-001-official-design-system-policy.md"
+    }
+  ]
+}
