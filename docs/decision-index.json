@@ -67,6 +67,37 @@
       "supersedes": null,
       "supersededBy": null,
       "recordPath": "docs/decisions/DS-DEC-001-official-design-system-policy.md"
+    },
+    {
+      "decisionId": "DS-DEC-004",
+      "title": "Document Edge button++ as the Product Semantic button wrapper",
+      "topic": "semantic-component-documentation",
+      "status": "APPROVED",
+      "keywords": [
+        "button++",
+        "edge-semantic",
+        "component-description",
+        "ai-retrieval",
+        "semantic-wrapper",
+        "global-base"
+      ],
+      "affectedVariables": [],
+      "affectedComponents": [
+        "button++",
+        "gsr-button-horizontal"
+      ],
+      "affectedCollections": [],
+      "affectedProducts": [
+        "Edge"
+      ],
+      "reconsiderWhen": [
+        "The canonical semantic button name replaces button++",
+        "The component property model changes",
+        "Global Base ownership or direct-use policy changes"
+      ],
+      "supersedes": null,
+      "supersededBy": null,
+      "recordPath": "docs/decisions/DS-DEC-004-edge-button-semantic-description.md"
     }
   ]
 }
